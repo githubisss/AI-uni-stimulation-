@@ -1,0 +1,6 @@
+{
+  "name": "Campus Copilot — Arunachala College 3D Digital Twin",
+  "description": "Interactive 3D smart campus digital twin for Arunachala College of Engineering for Women featuring explorable multi-floor buildings, detailed classroom interiors with live student occupancy simulation, AI room allocation copilot, and analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
